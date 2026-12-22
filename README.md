@@ -527,10 +527,6 @@ All [configuration parameters for the `rl-scan` command](#configuration-paramete
 | `--bearer-token` | Optional. If token-based authentication is required for accessing the Docker image, use this option to provide a Bearer token. Cannot be used with `--auth-user` and `--auth-pass`. |
 
 
-<!-- 2026-09-24; Spectra Assure CLI 3.5.9 has been released; rl-scanner v4.3.9 -->
-<!-- 2026-10-08; Spectra Assure CLI 3.6.0 has been released; rl-scanner v4.4.0 -->
-<!-- 2026-10-22; Spectra Assure CLI 3.7.0 has been released; rl-scanner v4.5.0 -->
-<!-- 2026-11-05; Spectra Assure CLI 3.7.1 has been released; rl-scanner v4.5.1 -->
-<!-- 2026-11-19; Spectra Assure CLI 3.7.2 has been released; rl-scanner v4.5.2 -->
 <!-- 2026-12-03; Spectra Assure CLI 3.7.3 has been released; rl-scanner v4.5.3 -->
 <!-- 2026-12-17; Spectra Assure CLI 3.7.4 has been released; rl-scanner v4.5.4 -->
+<!-- 2026-12-22; Spectra Assure CLI 3.7.5 has been released; rl-scanner v4.5.5 -->
